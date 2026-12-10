@@ -1,175 +1,170 @@
  <div align="center">
 
-# Hi, I'm Nayan Deepak Borse 👋
+# NAYAN BORSE
+### Turning Numbers into Business Intelligence.
 
-### 📊 Data Analyst | Python Enthusiast | Business Intelligence Learner
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=750&lines=DATA+ANALYST;SQL+%7C+PYTHON+%7C+POWER+BI;DATA+STORYTELLER;BUILDING+INSIGHTS+FROM+DATA" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=700&lines=Turning+Raw+Data+into+Useful+Insights;SQL+%7C+Python+%7C+Power+BI+%7C+Excel;Building+Interactive+Dashboards;Finding+Stories+Behind+the+Data" />
+<br/>
 
-📍 Pune, Maharashtra, India | 🎓 Computer Engineering Graduate (2026)
+[![Email](https://img.shields.io/badge/LET'S_TALK-borsenayan5%40gmail.com-00D9FF?style=for-the-badge&logo=gmail&logoColor=black)](mailto:borsenayan5@gmail.com)
 
-[![Email](https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail)](mailto:borsenayan5@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+📍 Pune, India &nbsp; | &nbsp; 🎓 Computer Engineering Graduate
 
 </div>
 
 ---
 
-## 🚀 About Me
+## `01 / WHO AM I`
 
-I'm an aspiring **Data Analyst** passionate about transforming raw data into meaningful insights and business recommendations.
+I'm **Nayan Deepak Borse**, an aspiring Data Analyst who believes every dataset has a story waiting to be discovered.
 
-- 📊 Completed 4 end-to-end analytics projects.
-- 🔍 Analyzed 24,000+ real-world records.
-- 🐍 Skilled in Python, SQL, Excel and Power BI.
-- 📈 Interested in Data Analytics and Business Intelligence.
-- 💼 Looking for Data Analyst, Business Analyst, MIS Executive and Power BI Developer opportunities.
-- 🌍 Open to remote opportunities and relocation.
-- ⚡ Available to join immediately.
+My focus is on converting complex datasets into clear insights, meaningful visualizations, and data-driven business decisions.
 
----
-
-## 💻 My Tech Stack
-
-### 🐍 Programming & Databases
-
-<img src="https://skillicons.dev/icons?i=python,mysql,postgres" />
-
-### 📊 Data Analytics & Visualization
-
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-1F4E79?style=for-the-badge&logo=tableau&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
-### 🛠️ Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
-
-**Other Skills:** DAX, Power Query, Matplotlib, Seaborn, Jupyter Notebook, MySQL Workbench, EDA, Cohort Analysis, RFM Segmentation and KPI Reporting.
+- 🔹 4 end-to-end analytics projects
+- 🔹 24,000+ records analyzed
+- 🔹 SQL database querying and analysis
+- 🔹 Python-based data cleaning and exploration
+- 🔹 Interactive Power BI dashboards
+- 🔹 Open to Data Analyst and Business Intelligence opportunities
 
 ---
 
-## 📂 Featured Projects
+## `02 / MY ANALYTICS TOOLKIT`
 
-### 🌟 1. Customer Retention & Segmentation Analysis
-
-**Technologies:** Python, Pandas, Seaborn, Power BI
-
-- Analyzed 10,000 orders from 2,581 customers.
-- Performed data cleaning and validation.
-- Developed cohort retention and RFM segmentation analysis.
-- Found that 24.7% of customers generated 51.9% of revenue.
-- Identified a 72.5% repeat-purchase rate.
-- Created an interactive Power BI dashboard.
-
-### 📈 2. Executive Sales Dashboard
-
-**Technologies:** Power BI, DAX, Power Query, Excel
-
-- Analyzed 2,707 orders and 6,698 units sold.
-- Built an interactive sales dashboard.
-- Total Revenue: 645.22K.
-- Gross Profit: 296.38K.
-- Gross Margin: 45.94%.
-- Designed KPI cards, maps, filters and country comparisons.
-
-### 📊 3. Retail Sales Performance Dashboard
-
-**Technologies:** Python, SQL, Power BI, Pandas
-
-- Analyzed 9,800+ orders from 2015–2018.
-- Used SQL joins, CTEs and window functions.
-- Identified approximately 40% sales gap between top and bottom regions.
-- Created a two-page interactive Power BI dashboard.
-
-### 🛍️ 4. Customer Shopping Behavior Analysis
-
-**Technologies:** Python, PostgreSQL, Power BI, Pandas
-
-- Analyzed 3,900 retail transactions.
-- Wrote 10+ PostgreSQL queries.
-- Segmented customers into New, Returning and Loyal groups.
-- Compared subscriber and non-subscriber spending.
-- Developed an interactive Power BI dashboard.
-
----
-
-## 💼 Internship Experience
-
-**Logistics Data Analyst Intern – YuvaIntern (Henry Harvin Education)**
-
-📅 October 2026 | Virtual
-
-- Completed logistics strategic planning and research.
-- Developed a Python data cleaning and preprocessing pipeline.
-- Handled missing values, outliers and normalization.
-- Completed a Jupyter Notebook data manipulation and visualization lab.
-
----
-
-## 🏆 Certifications
-
-- 📜 The Data Analyst Course: Complete Data Analyst Bootcamp – Udemy (2026)
-- 📜 Microsoft Excel Beginners to Advance – Skill Course (2026)
-- 📜 30 Days Power BI Micro Course – Skill Course (2026)
-
----
-
-## 🎓 Education
-
-**B.E. Computer Engineering**
-
-Loknete Gopinathji Munde Institute of Engineering Education and Research, Nashik
-
-- Graduation: 2026
-- CGPA: 7.03 / 10
-
----
-
-## 🌱 My Learning Journey
-
-```text
-SQL                 ███████████████
-Python              ███████████████
-Power BI            ███████████████
-Excel               ███████████████
-Data Visualization  ████████████░░░
-```
-
----
-
-## 🤝 Let's Connect
-
-📧 Email: [borsenayan5@gmail.com](mailto:borsenayan5@gmail.com)
-
-💼 LinkedIn: [Connect with me](YOUR_LINKEDIN_URL)
-
-🌐 Portfolio: [Visit my Portfolio](YOUR_PORTFOLIO_URL)
-
----
+| Area | Technologies |
+|---|---|
+| Programming | Python |
+| Database | MySQL, PostgreSQL |
+| Visualization | Power BI, Tableau |
+| Data Processing | Pandas, NumPy |
+| Reporting | Excel, DAX, Power Query |
+| Analysis | EDA, Cohort Analysis, RFM |
+| Tools | Git, GitHub, Jupyter Notebook, VS Code |
 
 <div align="center">
 
-### ⭐ Thanks for Visiting My Profile!
-
-**Turning Data into Insights, and Insights into Decisions.**
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PowerBI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 </div>
 
-<!--
-**borsenayan/borsenayan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## `03 / SELECTED WORK`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧩 PROJECT 01 — Customer Intelligence
+
+**Customer Retention & Segmentation Analysis**
+
+`Python` `Pandas` `Seaborn` `Power BI`
+
+- 10,000 orders | 2,581 customers
+- Identified a high-value Champions segment representing 24.7% of customers and 51.9% of revenue.
+- Developed cohort analysis and RFM segmentation.
+- Measured a 72.5% repeat-purchase rate.
+
+### 📊 PROJECT 02 — Executive Business Reporting
+
+**Executive Sales Dashboard**
+
+`Power BI` `DAX` `Excel` `Power Query`
+
+- 2,707 orders | 6,698 units sold
+- Revenue: 645.22K
+- Gross Profit: 296.38K
+- Gross Margin: 45.94%
+- Developed interactive KPI reporting and country-level analysis.
+
+### 📈 PROJECT 03 — Retail Performance Analytics
+
+**Retail Sales Performance Dashboard**
+
+`SQL` `Python` `Power BI` `Pandas`
+
+- 9,800+ orders analyzed.
+- Applied SQL CTEs, joins, RANK and LAG.
+- Identified approximately 40% sales gap between top and bottom regions.
+- Built a two-page interactive dashboard.
+
+### 🛒 PROJECT 04 — Consumer Behavior
+
+**Customer Shopping Behavior Analysis**
+
+`Python` `PostgreSQL` `Power BI`
+
+- Analyzed 3,900 transactions.
+- Wrote 10+ PostgreSQL queries.
+- Segmented customers into New, Returning and Loyal groups.
+- Compared subscriber and non-subscriber spending.
+
+---
+
+## `04 / PROFESSIONAL EXPERIENCE`
+
+**Logistics Data Analyst Intern**
+
+YuvaIntern — Henry Harvin Education
+
+`October 2026 | Virtual`
+
+- Developed a Python data-cleaning pipeline.
+- Processed missing values, outliers and normalization.
+- Completed logistics research and strategic planning.
+- Performed data manipulation and visualization in Jupyter Notebook.
+
+---
+
+## `05 / EDUCATION & CERTIFICATIONS`
+
+🎓 **B.E. Computer Engineering**
+
+Loknete Gopinathji Munde Institute of Engineering Education and Research, Nashik
+
+CGPA: 7.03 / 10 | 2026
+
+**Certifications**
+
+- Data Analyst Bootcamp — Udemy (2026)
+- Microsoft Excel Beginners to Advance — Skill Course (2026)
+- 30 Days Power BI Micro Course — Skill Course (2026)
+
+---
+
+## `06 / GITHUB ACTIVITY`
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+
+<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## `07 / CONNECT WITH ME`
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Professional_Network-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+
+[![Email](https://img.shields.io/badge/Gmail-Send_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:borsenayan5@gmail.com)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore_My_Work-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black)](YOUR_PORTFOLIO_URL)
+
+<br/>
+
+### "Good decisions begin with good data."
+
+**Thanks for exploring my profile!** 🚀
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=00D9FF&label=PROFILE+VISITORS" />
+
+</div>
