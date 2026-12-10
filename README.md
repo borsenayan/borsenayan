@@ -137,20 +137,24 @@ CGPA: 7.03 / 10 | 2026
 
 ## `06 / CONNECT WITH ME`
 
-<div align="center">
+\<div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Professional_Network-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+\<a href="mailto\:borsenayan5\@gmail.com">   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
 
-[![Email](https://img.shields.io/badge/Gmail-Send_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:borsenayan5@gmail.com)
+\<a href="[https://www.linkedin.com/in/nayan-borse-6a4b072b7/](https://www.linkedin.com/in/nayan-borse-6a4b072b7/)" target="\_blank">   \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore_My_Work-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black)](YOUR_PORTFOLIO_URL)
+\<a href="[https://borsenayan.github.io/](https://borsenayan.github.io/)" target="\_blank">
+&#x20; \<img src="[https://img.shields.io/badge/Portfolio-00A98F?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-00A98F?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
+\</a>
 
-<br/>
+\<br/>
 
 ### "Good decisions begin with good data."
 
 **Thanks for exploring my profile!** 🚀
 
+\<br/>
 
 
-</div>
+\</div>
+
