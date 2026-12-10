@@ -143,12 +143,4 @@ Data Storytelling             ████████████░░░
 
 ---
 
-<div align="center">
 
-### Thanks for stopping by!
-
-**I enjoy finding the story behind the numbers.**
-
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=2563EB&label=PROFILE+VIEWS" alt="Profile views" />
-
-</div>
