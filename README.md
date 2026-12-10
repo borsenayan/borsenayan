@@ -139,15 +139,24 @@ CGPA: 7.03 / 10 | 2026
 
 \<div align="center">
 
-\<a href="mailto\:borsenayan5\@gmail.com">   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+\<a href="mailto\:borsenayan5\@gmail.com">   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/> \</a>
 
-\<a href="[https://www.linkedin.com/in/nayan-borse-6a4b072b7/](https://www.linkedin.com/in/nayan-borse-6a4b072b7/)" target="\_blank">   \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+\<a href="[https://www.linkedin.com/in/nayan-borse-6a4b072b7/](https://www.linkedin.com/in/nayan-borse-6a4b072b7/)" target="\_blank">   \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/> \</a>
 
-\<a href="[https://borsenayan.github.io/](https://borsenayan.github.io/)" target="\_blank">
-&#x20; \<img src="[https://img.shields.io/badge/Portfolio-00A98F?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-00A98F?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-\</a>
+\<a href="[https://borsenayan.github.io/](https://borsenayan.github.io/)" target="\_blank">   \<img src="[https://img.shields.io/badge/Portfolio-00A98F?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-00A98F?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio"/> \</a>
+
+\<br/>\<br/>
+
+### "Good decisions begin with good data."
+
+**Thanks for exploring my profile!** 🚀
 
 \<br/>
+
+\<img src="[https://komarev.com/ghpvc/?username=borsenayan&style=flat-square&color=00D9FF&label=PROFILE+VISITORS](https://komarev.com/ghpvc/?username=borsenayan\&style=flat-square\&color=00D9FF\&label=PROFILE+VISITORS)" alt="Profile Visitors"/>
+
+\</div>
+
 
 ### "Good decisions begin with good data."
 
